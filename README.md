@@ -60,6 +60,7 @@ Daily LeetCode solutions
 | 2026-11-27 | 3946 (POD), 2190, 2194, 2200, 2206, 2210, 2224, 2231, 2239, 2248 |
 | 2026-11-28 | 3947 (POD), 2264, 2269, 2273, 2278, 2283, 2287, 2293, 2299, 2303 |
 | 2026-11-29 | 2076 (POD), 2309, 2315, 2325, 2331, 2335, 2341, 2347, 2351, 2357 |
+| 2026-11-30 | 1357 (POD), 2363, 2367, 2373, 2379, 2383, 2389, 2395, 2399, 2404 |
 
 ## GFG Log
 | Date | Problems |
@@ -115,3 +116,4 @@ Daily LeetCode solutions
 | 2026-11-27 | POTD Count Edges in Graph · GFG 160 bonus (Split Array in Three Equal Sum Subarrays, Fizz Buzz, PascalCase Pattern Matching, Palindrome Sentence, Minimum Repeat to Make Substring) |
 | 2026-11-28 | POTD Path Exists Between Two Vertices · GFG 160 bonus (Longest Prefix Suffix, Number to Words, Min Sum Pair using Digits, Meeting Rooms, Largest by Concatenating Array Elements, Minimum Increments to Make Distinct, Implement Lower Bound, Bitonic Point, Median of 2 Sorted Arrays of Different Sizes, Square Root) |
 | 2026-11-29 | POTD Minimum Edges Between Two Vertices · GFG 160 bonus (Koko Eating Bananas, Minimum Days to Make m Bouquets, Rotate a Matrix by 180 Counterclockwise, Create a Spiral Matrix from Array, Generate a Matrix with Given Row and Column Sums, Make Matrix Beautiful, Roman to Integer, Max Distance Between Same) |
+| 2026-11-30 | POTD Count Paths Between Two Vertices · GFG 160 Stack (Longest Valid Parentheses, Next Greater Element, Stock Span, Histogram Max Rectangular Area, Max of Min for Every Window Size, Get Min from Stack, Postfix Evaluation, Decode the String) |
