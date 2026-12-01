@@ -61,6 +61,7 @@ Daily LeetCode solutions
 | 2026-11-28 | 3947 (POD), 2264, 2269, 2273, 2278, 2283, 2287, 2293, 2299, 2303 |
 | 2026-11-29 | 2076 (POD), 2309, 2315, 2325, 2331, 2335, 2341, 2347, 2351, 2357 |
 | 2026-11-30 | 1357 (POD), 2363, 2367, 2373, 2379, 2383, 2389, 2395, 2399, 2404 |
+| 2026-12-01 | 1201 (POD), 2427, 2432, 2437, 2441, 2446, 2451, 2455, 2460, 2465 |
 
 ## GFG Log
 | Date | Problems |
@@ -117,3 +118,4 @@ Daily LeetCode solutions
 | 2026-11-28 | POTD Path Exists Between Two Vertices · GFG 160 bonus (Longest Prefix Suffix, Number to Words, Min Sum Pair using Digits, Meeting Rooms, Largest by Concatenating Array Elements, Minimum Increments to Make Distinct, Implement Lower Bound, Bitonic Point, Median of 2 Sorted Arrays of Different Sizes, Square Root) |
 | 2026-11-29 | POTD Minimum Edges Between Two Vertices · GFG 160 bonus (Koko Eating Bananas, Minimum Days to Make m Bouquets, Rotate a Matrix by 180 Counterclockwise, Create a Spiral Matrix from Array, Generate a Matrix with Given Row and Column Sums, Make Matrix Beautiful, Roman to Integer, Max Distance Between Same) |
 | 2026-11-30 | POTD Count Paths Between Two Vertices · GFG 160 Stack (Longest Valid Parentheses, Next Greater Element, Stock Span, Histogram Max Rectangular Area, Max of Min for Every Window Size, Get Min from Stack, Postfix Evaluation, Decode the String) |
+| 2026-12-01 | POTD Undirected Graph Cycle · GFG 160 Queue & Deque (K Sized Subarray Maximum, Longest Subarray With Limited Pairwise Difference), DP (Longest Increasing Subsequence, Longest String Chain, Edit Distance, Ways to Reach the nth Stair, Min Cost Climbing Stairs, 0-1 Knapsack, Coin Change Count Ways, Coin Change Minimum Coins) |
