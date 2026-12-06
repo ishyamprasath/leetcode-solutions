@@ -66,6 +66,7 @@ Daily LeetCode solutions
 | 2026-12-03 | 1203 (POD), 2529, 2535, 2540, 2544, 2549, 2553, 2558, 2562, 2566, 2570, 2578, 2582, 2586, 2591, 2595, 2600 |
 | 2026-12-04 | 3884 (POD), 2605, 2609, 2614, 2639, 2643, 2644, 2656, 2660, 2670, 2678, 2682, 2696, 2697, 2706, 2710, 2716 |
 | 2026-12-05 | 3561 (POD), 2717, 2729, 2733, 2739, 2744, 2748, 2760, 2765, 2784, 2788, 2806, 2810, 2815, 2828, 2833, 2839 |
+| 2026-12-06 | 2097 (POD), 2843, 2848, 2855, 2859, 2864, 2869, 2873, 2899, 2900, 2903, 2908, 2917, 2923, 2928, 2932, 2937 |
 
 ## GFG Log
 | Date | Problems |
@@ -127,3 +128,4 @@ Daily LeetCode solutions
 | 2026-12-03 | POTD M-Coloring Problem · GFG 160 Recursion bonus (Possible Words From Phone Digits, Generate IP Addresses, Target Sum Combinations, Combination Sum Without Repetition), Linked List bonus (LFU Cache), Tree bonus (Symmetric Tree, Balanced Tree Check, Vertical Tree Traversal, Distribute Candies, Normal BST to Balanced BST, Count BST Nodes in Range, Corona Vaccine), Heap bonus (Top K Frequent, Attend All Meetings II, Meeting Rooms III, Rearrange Characters, Nearly Sorted), Stack bonus (Get Max from Stack, Celebrity Problem, Next Greater Element, Sum of Max of Subarrays), Graph bonus (Course Schedule, Connected Components), Tries bonus (Longest Valid Word with All Prefixes, Maximum XOR with an Element), Bit Manipulation bonus (Total Hamming Distance, Subsets, Sum of XOR of All Subsets); course-URL resubmits (LL bonus 3, Bipartite Graph, Graph main 3, Greedy main 5) — all GFG 160 problems now solved |
 | 2026-12-04 | POTD Directed Graph Cycle · GFG 160: all course problems (main + bonus tracks) verified solved; nothing remaining |
 | 2026-12-05 | POTD Count Strongly Connected Components · GFG 160: complete, nothing remaining |
+| 2026-12-06 | POTD Ancestor Nodes in DAG · GFG 160: complete, nothing remaining |
