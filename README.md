@@ -67,6 +67,7 @@ Daily LeetCode solutions
 | 2026-12-04 | 3884 (POD), 2605, 2609, 2614, 2639, 2643, 2644, 2656, 2660, 2670, 2678, 2682, 2696, 2697, 2706, 2710, 2716 |
 | 2026-12-05 | 3561 (POD), 2717, 2729, 2733, 2739, 2744, 2748, 2760, 2765, 2784, 2788, 2806, 2810, 2815, 2828, 2833, 2839 |
 | 2026-12-06 | 2097 (POD), 2843, 2848, 2855, 2859, 2864, 2869, 2873, 2899, 2900, 2903, 2908, 2917, 2923, 2928, 2932, 2937 |
+| 2026-12-07 | 2086 (POD), 2946, 2951, 2956, 2960, 2965, 2970, 2974, 2980, 2996, 3000, 3005, 3019, 3024, 3028, 3033, 3038 |
 
 ## GFG Log
 | Date | Problems |
@@ -129,3 +130,4 @@ Daily LeetCode solutions
 | 2026-12-04 | POTD Directed Graph Cycle · GFG 160: all course problems (main + bonus tracks) verified solved; nothing remaining |
 | 2026-12-05 | POTD Count Strongly Connected Components · GFG 160: complete, nothing remaining |
 | 2026-12-06 | POTD Ancestor Nodes in DAG · GFG 160: complete, nothing remaining |
+| 2026-12-07 | POTD Shortest Path with at most k Nodes · GFG 160: complete, nothing remaining |
