@@ -135,3 +135,4 @@ Daily LeetCode solutions
 | 2026-12-07 | POTD Shortest Path with at most k Nodes · GFG 160: complete, nothing remaining |
 | 2026-12-08 | POTD Minimum Spanning Tree · GFG 160: complete, nothing remaining |
 | 2026-12-09 | POTD Minimum Weight Cycle · GFG 160: complete, nothing remaining |
+| 2026-12-10 | POTD Shortest Cycle · GFG 160: complete, nothing remaining |
