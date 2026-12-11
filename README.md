@@ -71,6 +71,7 @@ Daily LeetCode solutions
 | 2026-12-08 | 2256 (POD), 3042, 3046, 3065, 3069, 3074, 3079, 3083, 3095, 3099, 3100, 3114, 3120, 3127, 3131, 3136, 3142 |
 | 2026-12-09 | 2301 (POD), 3146, 3151, 3158, 3162, 3168, 3174, 3178, 3184, 3200, 3206, 3210, 3216, 3226, 3232, 3238, 3242 |
 | 2026-12-10 | 2295 (POD), 3248, 3258, 3264, 3270, 3274, 3280, 3289, 3300, 3304, 3314, 3330, 3340, 3354, 3370, 3375, 3379 |
+| 2026-12-11 | 3983 (POD), 3386, 3392, 3396, 3402, 3407, 3417, 3423, 3427, 3432, 3438, 3442, 3452, 3456, 3461, 3467, 3471 |
 
 ## GFG Log
 | Date | Problems |
@@ -137,3 +138,4 @@ Daily LeetCode solutions
 | 2026-12-08 | POTD Minimum Spanning Tree · GFG 160: complete, nothing remaining |
 | 2026-12-09 | POTD Minimum Weight Cycle · GFG 160: complete, nothing remaining |
 | 2026-12-10 | POTD Shortest Cycle · GFG 160: complete, nothing remaining |
+| 2026-12-11 | POTD Graph Diameter · GFG 160: complete, nothing remaining |
