@@ -141,3 +141,4 @@ Daily LeetCode solutions
 | 2026-12-10 | POTD Shortest Cycle · GFG 160: complete, nothing remaining |
 | 2026-12-11 | POTD Graph Diameter · GFG 160: complete, nothing remaining |
 | 2026-12-12 | POTD Minimum Height Roots · GFG 160: complete, nothing remaining |
+| 2026-12-13 | POTD Longest Cycle in Special Graph · GFG 160: complete, nothing remaining |
