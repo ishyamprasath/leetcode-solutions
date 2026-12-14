@@ -74,6 +74,7 @@ Daily LeetCode solutions
 | 2026-12-11 | 3983 (POD), 3386, 3392, 3396, 3402, 3407, 3417, 3423, 3427, 3432, 3438, 3442, 3452, 3456, 3461, 3467, 3471 |
 | 2026-12-12 | 3732 (POD), 3477, 3483, 3487, 3492, 3498, 3502, 3507, 3512, 3516, 3536, 3541, 3545, 3560, 3582, 3591, 3602 |
 | 2026-12-13 | 1844 (POD), 3622, 3633, 3658, 3663, 3668, 3674, 3678, 3683, 3684, 3688, 3692, 3697, 3701, 3707, 3712, 3718 |
+| 2026-12-14 | 2088 (POD), 3726, 3740, 3745, 3750, 3754, 3769, 3774, 3783, 3794, 3798, 3803, 3813, 3823, 3827, 3833, 3838 |
 
 ## GFG Log
 | Date | Problems |
@@ -143,3 +144,4 @@ Daily LeetCode solutions
 | 2026-12-11 | POTD Graph Diameter · GFG 160: complete, nothing remaining |
 | 2026-12-12 | POTD Minimum Height Roots · GFG 160: complete, nothing remaining |
 | 2026-12-13 | POTD Longest Cycle in Special Graph · GFG 160: complete, nothing remaining |
+| 2026-12-14 | POTD Reachable Rooms · GFG 160: complete, nothing remaining |
